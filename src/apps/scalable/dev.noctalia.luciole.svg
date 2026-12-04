@@ -1,38 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
-   width="64"
-   height="64"
-   viewBox="0 0 64 64"
-   version="1.1"
-   id="svg37"
-   sodipodi:docname="dev.noctalia.luciole.svg"
-   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns:xlink="http://www.w3.org/1999/xlink"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg">
-  <sodipodi:namedview
-     id="namedview1"
-     pagecolor="#ffffff"
-     bordercolor="#000000"
-     borderopacity="0.25"
-     inkscape:showpageshadow="2"
-     inkscape:pageopacity="0.0"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="1.219483"
-     inkscape:cx="554.74329"
-     inkscape:cy="718.33721"
-     inkscape:window-width="2024"
-     inkscape:window-height="1598"
-     inkscape:window-x="0"
-     inkscape:window-y="0"
-     inkscape:window-maximized="0"
-     inkscape:current-layer="svg37" />
-  <title
-     id="title1">Luciole: file manager</title>
-  <defs
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:svg="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><defs
      id="defs23">
     <linearGradient
        id="tab"
@@ -249,47 +215,13 @@
        y2="289.30658"
        gradientTransform="matrix(0.69739312,0,0,1.4339115,33.630804,-18.554926)"
        gradientUnits="userSpaceOnUse" />
-  </defs>
-<rect x="4" y="3.969" width="56.002" height="56.002" rx="13.002" ry="13.002" fill="#efeaff"/>
-<path d="M3.998 45.998v1c0 7.203 5.8 13.004 13.004 13.004h29.996c7.203 0 13.004-5.8 13.004-13.004v-1c0 7.203-5.8 13.002-13.004 13.002H17.002A12.975 12.975 0 0 1 3.998 45.998" opacity=".15"/>
-<path fill="#fff" opacity=".5" d="M3.998 18.004v-1C3.998 9.801 9.798 4 17.002 4h29.996c7.203 0 13.004 5.8 13.004 13.004v1c0-7.203-5.8-13.002-13.004-13.002H17.002A12.975 12.975 0 0 0 3.998 18.004"/>
-<clipPath id="luciole-clip"><rect x="4" y="3.969" width="56.002" height="56.002" rx="13.002" ry="13.002"/></clipPath>
-<g clip-path="url(#luciole-clip)">
-<g transform="translate(6.4577,3.9007) scale(0.1013684754)">
-  <!-- No background: every shape is part of the mark -->
-  <g
-     id="g42"
-     transform="matrix(1.2001455,0,0,1.2001455,-55.857133,-65.643691)">
-    <path
-       fill="url(#tab)"
-       d="M 51,131 C 51,108 69,90 93,90 h 116 c 17,0 28,6 40,20 l 23,26 c 7,8 15,10 27,10 h 118 c 28,0 45,18 45,45 V 366 H 51 Z"
-       id="path23"
-       style="fill:url(#tab)" />
-    <path
-       fill="url(#fold)"
-       d="m 51,290 c 13,-60 34,-103 84,-114 20,-5 45,-4 66,-4 h 230 c 24,0 39,18 39,40 v 174 c 0,23 -17,40 -42,40 H 94 C 68,426 51,408 51,383 Z"
-       id="path24"
-       style="fill:url(#fold)" />
-    <path
-       fill="url(#folder)"
-       d="M 51,298 C 94,228 147,185 228,172 h 202 c 25,0 40,18 40,41 v 173 c 0,23 -17,40 -42,40 H 94 C 68,426 51,408 51,383 Z"
-       id="path25"
-       style="fill:url(#folder)" />
-  </g>
-  <!-- luminous halo outside the silhouette, restricted to the terminal tip -->
-  <!-- one continuous tapered abdomen, attached to the thorax beneath the wings -->
-  <!-- subtle body shading, not a second abdomen -->
-  <!-- illuminated terminal section, clipped within the same abdomen silhouette -->
-  <clipPath
+  </defs><linearGradient id="plate" x1="0" y1="0" x2="0.75" y2="1"><stop stop-color="#6a4fd0"/><stop offset="1" stop-color="#2a1a6e"/></linearGradient><clipPath id="plateclip"><rect x="4" y="3.969" width="56.002" height="56.002" rx="13.002" ry="13.002"/></clipPath><clipPath
      id="abdomenClip">
     <use
        href="#abdomen"
        id="use27"
        transform="translate(-33.630804,18.554926)" />
-  </clipPath>
-  <!-- four wings, close in visual area and each individually legible -->
-  <!-- head and unlit antennae -->
-  <g
+  </clipPath><g clip-path="url(#plateclip)"><rect x="4" y="3.969" width="56.002" height="56.002" rx="13.002" ry="13.002" fill="url(#plate)"/><path d="M3.998 45.998v1c0 7.203 5.8 13.004 13.004 13.004h29.996c7.203 0 13.004-5.8 13.004-13.004v-1c0 7.203-5.8 13.002-13.004 13.002H17.002A12.975 12.975 0 0 1 3.998 45.998" opacity=".15"/><path fill="#fff" opacity=".15" d="M3.998 18.004v-1C3.998 9.801 9.798 4 17.002 4h29.996c7.203 0 13.004 5.8 13.004 13.004v1c0-7.203-5.8-13.002-13.004-13.002H17.002A12.975 12.975 0 0 0 3.998 18.004"/><g transform="translate(-10.04797048,-6.03874539) scale(0.1251660517)"><g
      id="g41"
      transform="matrix(1.6381535,0,0,1.6381535,-307.36637,-240.85964)">
     <ellipse
@@ -402,7 +334,4 @@
        fill="url(#head)"
        id="circle37"
        style="fill:url(#head)" />
-  </g>
-</g>
-</g>
-</svg>
+  </g></g></g></svg>
